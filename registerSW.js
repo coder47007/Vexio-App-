@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/Vexio-App-/sw.js', { scope: '/Vexio-App-/' })})}
